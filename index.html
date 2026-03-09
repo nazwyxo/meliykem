@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nişan Davetiyesi</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background-image:url("cicek.png");
+background-size:cover;
+background-position:center;
+font-family:"Times New Roman",serif;
+}
+
+/* zarf */
+
+.envelope{
+width:300px;
+height:200px;
+background:#f5a3c7;
+border-radius:8px;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* kalp */
+
+.heart{
+font-size:40px;
+cursor:pointer;
+}
+
+/* mektup */
+
+.letter{
+display:none;
+width:350px;
+padding:40px;
+background:#ffd6e7;
+border-radius:10px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1{
+font-size:36px;
+margin-bottom:10px;
+}
+
+p{
+font-size:18px;
+line-height:1.6;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- zarf -->
+
+<div class="envelope" id="envelope">
+
+<div class="heart" onclick="openLetter()">❤️</div>
+
+</div>
+
+<!-- mektup -->
+
+<div class="letter" id="letter">
+
+<h1>Meliyke & Berat</h1>
+
+<p>
+19 Nisan 2026<br>
+13:00 – 16:00
+</p>
+
+<p>
+Rabey Davet Evi<br>
+Malkoçoğlu Mah. Eski Edirne Asfaltı Cad. 835<br>
+Sultangazi / İstanbul
+</p>
+
+<p>
+En güzel günümüzde sizleri aramızda görmekten mutluluk duyarız.
+</p>
+
+</div>
+
+<script>
+
+function openLetter(){
+
+document.getElementById("envelope").style.display="none";
+document.getElementById("letter").style.display="block";
+
+}
+
+</script>
+
+</body>
+</html>
